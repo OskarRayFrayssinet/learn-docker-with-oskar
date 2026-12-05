@@ -2,16 +2,16 @@ Svar på frågorna i övning 04 (se README.md i den här mappen).
 
 Skriv ditt svar efter kolonet, på samma rad. Skriv bara svaret, t.ex.   Fråga 1: 11110000
 
-Fråga 1:
-Fråga 2:
-Fråga 3:
-Fråga 4:
-Fråga 5:
-Fråga 6:
-Fråga 7:
-Fråga 8:
-Fråga 9:
-Fråga 10:
-Fråga 11:
-Fråga 12:
-Fråga 13:
+fråga 1: TCP
+Fråga 2: UDP
+Fråga 3: 80
+Fråga 4: 443
+Fråga 5: 22
+Fråga 6: 65535
+Fråga 7: 104.20.23.154
+Fråga 8: GET
+Fråga 9: 404
+Fråga 10: nginx
+Fråga 11: HTTP/1.1 200 OK
+Fråga 12: Listen
+Fråga 13: 101
