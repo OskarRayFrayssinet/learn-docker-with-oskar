@@ -2,7 +2,7 @@ Svar på frågorna i övning 05 (se README.md i den här mappen).
 
 Skriv ditt svar efter kolonet, på samma rad. Kommandon skrivs på EN rad.
 
-Fråga 1:
-Fråga 2:
-Fråga 3:
-Fråga 4:
+Fråga 1: docker exec -it webb sh 
+Fråga 2: docker logs -f webb 
+Fråga 3: Ändringen försvann eftersom containern togs bort och skapades på nytt.
+Fråga 4: docker rm -f webb && docker run -d --name webb -p 8080:80 nginx:alpine 
