@@ -1,0 +1,1 @@
+Chattserver har ingen portmappning eftersom det bara är en container som klienterna når. Klienterna har portmappningar för att man ska kunna nå dem webbläsaren via datorns portar 8081 och 8082.

@@ -1,0 +1,2 @@
+Docker tar filen från datorn och lägger en kopia i containern när imagen byggs, och det är därför filen finns 
+på båda.

@@ -1,0 +1,3 @@
+Det är Dockers DNS-server som översätter namnet till IP.
+
+Docker Compose gör nätverket chatt_default. Containrarna hittar varandra med namnen. Därför behöver man inte ange IP'n i default.conf.
