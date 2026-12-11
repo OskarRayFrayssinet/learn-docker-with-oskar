@@ -1,5 +1,5 @@
 const { WebSocketServer } = require('ws');
-const wss = new WebSocketServer({ port: 3000 });
+const wss = new WebSocketServer({ port: 4000 });
 
 wss.on('connection', (ws) => {
     ws.on('message', (data) => {
@@ -9,4 +9,4 @@ wss.on('connection', (ws) => {
     });
 });
 
-console.log("Chattserver körs på port 3000");
+console.log("Chattserver körs på port 4000");
