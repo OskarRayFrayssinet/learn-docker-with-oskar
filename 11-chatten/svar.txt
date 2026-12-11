@@ -7,13 +7,13 @@ De andra "Svara på"-frågorna i chatt/README.md svarar du på muntligt, till ex
 Skriv ditt svar efter kolonet, på samma rad. Spara filen. Kursappen kontrollerar direkt.
 
 Chattövning 4: Vem översätter namnet chattserver till en IP-adress?
-Fråga 1:
+Fråga 1: Docker dns-servrar
 
 Chattövning 12: Varför kan containern som startades utan --network chatt-nat inte hitta klient1?
-Fråga 2:
+Fråga 2: För att klient1 finns inte i nätverket av containern
 
 Chattövning 13, steg 3: Vilken statuskod svarar servern med när du når den direkt med curl.exe? (tre siffror)
-Fråga 3:
+Fråga 3: 101
 
 Sabotage 3 i del 5: Vilken statuskod får webbläsaren när proxy_pass pekar på fel port? (tre siffror)
-Fråga 4:
+Fråga 4: 

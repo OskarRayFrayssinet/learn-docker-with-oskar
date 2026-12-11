@@ -3,6 +3,7 @@ services:
     build: ./server
     networks:
       - chatt-nat
+
   klient1:
     build: ./klient
     ports:
@@ -11,15 +12,32 @@ services:
       - ./klient:/usr/share/nginx/html:ro
     networks:
       - chatt-nat
+
   klient2:
     build: ./klient
     ports:
-      - "8082:80"  
+      - "8082:80"
     networks:
-      - chatt-nat    
+      - chatt-nat
+
   klient3:
     build: ./klient
     ports:
       - "8083:80"
     networks:
       - chatt-nat
+
+  bot:
+    build: ./bot
+    profiles: ["bot"]
+    environment:
+      CHATT_URL: ws://chattserver:4000
+      BOT_NAMN: Bot
+    depends_on:
+      - chattserver
+    networks:
+      - chatt-nat
+
+networks:
+  chatt-nat:
+    name: chatt-nat
